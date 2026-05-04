@@ -1,0 +1,15 @@
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\bin\Debug\net8.0\project01.exe
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\bin\Debug\net8.0\project01.deps.json
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\bin\Debug\net8.0\project01.runtimeconfig.json
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\bin\Debug\net8.0\project01.dll
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\bin\Debug\net8.0\project01.pdb
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.AssemblyInfoInputs.cache
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.AssemblyInfo.cs
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.csproj.CoreCompileInputs.cache
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.sourcelink.json
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.dll
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\refint\project01.dll
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.pdb
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\project01.genruntimeconfig.cache
+C:\Users\shima\OneDrive\Desktop\Simple-E-Commerce-System\solution01\project01\obj\Debug\net8.0\ref\project01.dll
